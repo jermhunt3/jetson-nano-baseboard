@@ -4,3 +4,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Implement request ID propagation for better tracing across services
+
+# Refactor the parser to use a proper state machine instead of regex
