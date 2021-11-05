@@ -4,3 +4,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Bump the tool version and update the pre-commit hook config
+
+# Add a comment explaining why we disable the linter on this line
