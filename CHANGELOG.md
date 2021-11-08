@@ -12,3 +12,6 @@
 
 ## 2021-11-08
 - Bump dependency to get the security fix for the reported CVE
+
+## 2021-11-08
+- Adjust the batch size to reduce memory usage on large inputs

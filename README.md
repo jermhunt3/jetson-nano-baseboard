@@ -80,3 +80,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Improve the error recovery when the database connection is lost
 
 - Support both YAML and JSON config formats for flexibility
+
+- Correct the timestamp format to use ISO 8601 for consistency
