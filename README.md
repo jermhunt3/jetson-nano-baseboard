@@ -78,3 +78,5 @@ You may need to adjust the devicetree entries for video accessories to make them
 This project is licensed under the [Apache-2.0](LICENSE) license.
 
 - Improve the error recovery when the database connection is lost
+
+- Support both YAML and JSON config formats for flexibility
