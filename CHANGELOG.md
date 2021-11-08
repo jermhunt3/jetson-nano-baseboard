@@ -9,3 +9,6 @@
 
 ## 2021-11-05
 - Improve the default config so it works out of the box for dev
+
+## 2021-11-08
+- Bump dependency to get the security fix for the reported CVE
