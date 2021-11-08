@@ -6,3 +6,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Fix bug where the parser would hang on malformed input
