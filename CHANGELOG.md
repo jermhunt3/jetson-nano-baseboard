@@ -15,3 +15,6 @@
 
 ## 2021-11-08
 - Adjust the batch size to reduce memory usage on large inputs
+
+## 2021-11-11
+- Fix the memory leak in the long-running worker process

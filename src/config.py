@@ -8,3 +8,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Correct the default so it matches what the documentation says
