@@ -12,3 +12,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Implement proper backoff with jitter for the retry logic
+
+# Add a smoke test that runs in CI to catch obvious regressions

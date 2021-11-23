@@ -8,3 +8,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Remove the unused parameter that was left from an old refactor
+
+# Support both relative and absolute paths for the config file
