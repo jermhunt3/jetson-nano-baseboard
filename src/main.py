@@ -6,3 +6,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Handle the case when the external service returns an empty list
+
+# Support custom headers in the client for API key or auth tokens

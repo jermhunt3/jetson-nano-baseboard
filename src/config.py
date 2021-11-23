@@ -10,3 +10,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Correct the default so it matches what the documentation says
+
+# Support passing options through the config file as well as CLI
