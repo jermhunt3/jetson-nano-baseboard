@@ -18,3 +18,6 @@
 
 ## 2021-11-11
 - Fix the memory leak in the long-running worker process
+
+## 2021-11-23
+- Clean up the TODO comments that were already addressed

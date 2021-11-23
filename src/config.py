@@ -12,3 +12,5 @@
 # Correct the default so it matches what the documentation says
 
 # Support passing options through the config file as well as CLI
+
+# Implement proper backoff with jitter for the retry logic
