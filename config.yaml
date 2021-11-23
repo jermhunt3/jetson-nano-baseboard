@@ -8,3 +8,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Fix bug where the parser would hang on malformed input
+
+# Simplify the CLI by merging the two similar subcommands into one
