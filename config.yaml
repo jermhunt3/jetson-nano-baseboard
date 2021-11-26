@@ -12,3 +12,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Add a smoke test that runs in CI to catch obvious regressions

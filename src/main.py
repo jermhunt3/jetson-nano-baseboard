@@ -10,3 +10,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Correct typo in the error message shown when validation fails
