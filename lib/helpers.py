@@ -14,3 +14,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Bump the CI image to use the latest stable runner version
