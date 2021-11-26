@@ -8,3 +8,5 @@
 # Handle the case when the external service returns an empty list
 
 # Support custom headers in the client for API key or auth tokens
+
+# Improve the startup time by lazy-loading the heavy modules
