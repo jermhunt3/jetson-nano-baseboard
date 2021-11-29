@@ -21,3 +21,6 @@
 
 ## 2021-11-23
 - Clean up the TODO comments that were already addressed
+
+## 2021-11-29
+- Adjust timeout and retry settings based on production observations
