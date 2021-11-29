@@ -12,3 +12,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Correct typo in the error message shown when validation fails
+
+# Update the license file and add the new third-party notices
