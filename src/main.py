@@ -14,3 +14,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Update the license file and add the new third-party notices
+
+# Clean up the formatting and run the linter on the changed files

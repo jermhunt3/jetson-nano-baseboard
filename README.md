@@ -86,3 +86,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Simplify the build script by using the same steps for dev and prod
 
 - Add integration tests for the new export endpoint
+
+- Improve the CLI help text so it's clear how to use each option

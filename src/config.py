@@ -14,3 +14,5 @@
 # Support passing options through the config file as well as CLI
 
 # Implement proper backoff with jitter for the retry logic
+
+# Handle the case when the external service returns an empty list
