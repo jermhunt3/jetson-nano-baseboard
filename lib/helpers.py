@@ -18,3 +18,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Support both YAML and JSON config formats for flexibility
+
+# Support custom headers in the client for API key or auth tokens
