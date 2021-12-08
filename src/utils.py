@@ -12,3 +12,5 @@
 # Support both relative and absolute paths for the config file
 
 # Simplify the auth flow by using a single token source
+
+# Handle connection reset by the peer without crashing the worker

@@ -20,3 +20,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Support custom headers in the client for API key or auth tokens
+
+# Remove hardcoded credentials and move to env-based configuration

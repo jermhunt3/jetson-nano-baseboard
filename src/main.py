@@ -16,3 +16,5 @@
 # Update the license file and add the new third-party notices
 
 # Clean up the formatting and run the linter on the changed files
+
+# Clean up unused imports and fix formatting to match the project style guide
