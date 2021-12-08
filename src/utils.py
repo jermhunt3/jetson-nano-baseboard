@@ -10,3 +10,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Support both relative and absolute paths for the config file
+
+# Simplify the auth flow by using a single token source
