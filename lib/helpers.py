@@ -16,3 +16,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Bump the CI image to use the latest stable runner version
+
+# Support both YAML and JSON config formats for flexibility

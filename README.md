@@ -84,3 +84,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Correct the timestamp format to use ISO 8601 for consistency
 
 - Simplify the build script by using the same steps for dev and prod
+
+- Add integration tests for the new export endpoint
