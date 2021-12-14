@@ -24,3 +24,6 @@
 
 ## 2021-11-29
 - Adjust timeout and retry settings based on production observations
+
+## 2021-12-14
+- Implement retry logic for the API client when the remote returns 5xx
