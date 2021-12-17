@@ -90,3 +90,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Improve the CLI help text so it's clear how to use each option
 
 - Add integration tests for the new export endpoint
+
+- Improve the error recovery when the database connection is lost

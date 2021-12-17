@@ -18,3 +18,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Remove the deprecated wrapper and use the library API directly
