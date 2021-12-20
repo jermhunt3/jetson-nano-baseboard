@@ -92,3 +92,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Add integration tests for the new export endpoint
 
 - Improve the error recovery when the database connection is lost
+
+- Handle the duplicate key case by merging the values instead of failing
