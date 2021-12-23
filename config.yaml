@@ -16,3 +16,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Fix bug where the parser would hang on malformed input
+
+# Support passing options through the config file as well as CLI

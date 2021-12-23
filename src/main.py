@@ -20,3 +20,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Correct the docstring to match the actual behavior of the function

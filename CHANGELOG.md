@@ -27,3 +27,6 @@
 
 ## 2021-12-14
 - Implement retry logic for the API client when the remote returns 5xx
+
+## 2021-12-23
+- Support both relative and absolute paths for the config file
