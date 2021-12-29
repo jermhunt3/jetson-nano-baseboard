@@ -22,3 +22,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Improve the error recovery when the database connection is lost

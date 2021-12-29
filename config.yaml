@@ -18,3 +18,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Support passing options through the config file as well as CLI
+
+# Update README with installation steps and environment variable documentation
