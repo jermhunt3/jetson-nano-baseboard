@@ -30,3 +30,6 @@
 
 ## 2021-12-23
 - Support both relative and absolute paths for the config file
+
+## 2021-12-29
+- Improve performance by caching the result of the expensive lookup
