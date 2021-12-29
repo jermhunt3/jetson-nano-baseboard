@@ -94,3 +94,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Improve the error recovery when the database connection is lost
 
 - Handle the duplicate key case by merging the values instead of failing
+
+- Simplify error messages so they are actionable for the end user
