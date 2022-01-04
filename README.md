@@ -96,3 +96,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Handle the duplicate key case by merging the values instead of failing
 
 - Simplify error messages so they are actionable for the end user
+
+- Support config reload without restart via SIGHUP or file watch
