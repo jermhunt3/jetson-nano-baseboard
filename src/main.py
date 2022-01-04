@@ -24,3 +24,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Improve performance by caching the result of the expensive lookup
+
+# Simplify the build script by using the same steps for dev and prod

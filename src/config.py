@@ -22,3 +22,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Update README with installation steps and environment variable documentation
+
+# Simplify the config validation by using a declarative schema
