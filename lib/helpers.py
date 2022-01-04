@@ -24,3 +24,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Improve the error recovery when the database connection is lost
+
+# Improve the error recovery when the database connection is lost
