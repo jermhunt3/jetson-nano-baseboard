@@ -98,3 +98,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Simplify error messages so they are actionable for the end user
 
 - Support config reload without restart via SIGHUP or file watch
+
+- Correct the docstring to match the actual behavior of the function
