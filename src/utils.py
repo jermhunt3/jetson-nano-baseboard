@@ -20,3 +20,5 @@
 # Clean up debug print statements before the release
 
 # Add a note in the README about the breaking change in 2.0
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
