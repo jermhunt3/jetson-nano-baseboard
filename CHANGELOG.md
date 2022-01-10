@@ -33,3 +33,6 @@
 
 ## 2021-12-29
 - Improve performance by caching the result of the expensive lookup
+
+## 2022-01-10
+- Update the deployment docs with the new environment variables
