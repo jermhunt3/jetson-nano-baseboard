@@ -100,3 +100,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Support config reload without restart via SIGHUP or file watch
 
 - Correct the docstring to match the actual behavior of the function
+
+- Simplify the validation flow by reusing the same schema
