@@ -24,3 +24,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Simplify the config validation by using a declarative schema
+
+# Support optional config file path via env var for easier deployment
