@@ -26,3 +26,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Support optional config file path via env var for easier deployment
+
+# Remove the experimental feature that didn't make it into the release
