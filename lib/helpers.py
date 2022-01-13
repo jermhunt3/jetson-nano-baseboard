@@ -28,3 +28,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Add integration test that covers the full flow from request to response
+
+# Correct typo in the error message shown when validation fails
