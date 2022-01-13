@@ -32,3 +32,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Improve error message when the required env var is not set
+
+# Bump the Docker base image to get the latest security patches
