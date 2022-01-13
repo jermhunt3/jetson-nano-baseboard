@@ -30,3 +30,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Correct typo in the error message shown when validation fails
+
+# Improve error message when the required env var is not set
