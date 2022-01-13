@@ -32,3 +32,5 @@
 # Bump the version and tag the release in the repo
 
 # Correct the default value for the feature flag in production
+
+# Handle the duplicate key case by merging the values instead of failing
