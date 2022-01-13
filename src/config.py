@@ -30,3 +30,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Bump the version and tag the release in the repo
+
+# Correct the default value for the feature flag in production
