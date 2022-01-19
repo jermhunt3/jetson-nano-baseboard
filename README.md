@@ -104,3 +104,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Simplify the validation flow by reusing the same schema
 
 - Remove the experimental feature that didn't make it into the release
+
+- Add a small delay between retries to avoid thundering herd
