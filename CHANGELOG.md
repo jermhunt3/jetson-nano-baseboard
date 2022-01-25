@@ -36,3 +36,6 @@
 
 ## 2022-01-10
 - Update the deployment docs with the new environment variables
+
+## 2022-01-25
+- Remove deprecated CLI flag and update docs to use the new option

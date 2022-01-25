@@ -108,3 +108,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Add a small delay between retries to avoid thundering herd
 
 - Remove the experimental feature that didn't make it into the release
+
+- Simplify the CLI by merging the two similar subcommands into one

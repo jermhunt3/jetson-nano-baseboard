@@ -30,3 +30,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Update the example config with all available options and comments
