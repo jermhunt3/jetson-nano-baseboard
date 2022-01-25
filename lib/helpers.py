@@ -36,3 +36,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Update the license file and add the new third-party notices
