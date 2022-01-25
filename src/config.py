@@ -36,3 +36,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Correct the docstring to match the actual behavior of the function
+
+# Handle timeout gracefully and return a clear error to the caller
