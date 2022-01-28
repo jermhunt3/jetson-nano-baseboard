@@ -32,3 +32,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Add integration test that covers the full flow from request to response
+
+# Bump dependency to get the security fix for the reported CVE
