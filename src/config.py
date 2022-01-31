@@ -38,3 +38,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Bump the library version and pin the dependency in requirements

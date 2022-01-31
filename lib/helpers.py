@@ -38,3 +38,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Update the license file and add the new third-party notices
+
+# Remove hardcoded credentials and move to env-based configuration
