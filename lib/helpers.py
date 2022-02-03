@@ -40,3 +40,5 @@
 # Update the license file and add the new third-party notices
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Implement fallback to default value when config key is missing
