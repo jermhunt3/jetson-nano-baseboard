@@ -36,3 +36,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Bump the library version and pin the dependency in requirements
+
+# Handle the partial write case and retry the remaining bytes
