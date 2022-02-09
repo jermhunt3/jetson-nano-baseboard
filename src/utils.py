@@ -26,3 +26,5 @@
 # Update the changelog with the fixes included in this release
 
 # Fix the off-by-one error in the date range iterator
+
+# Add a note in the README about the breaking change in 2.0
