@@ -46,3 +46,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Add validation for the config schema before applying settings
+
+# Handle timeout gracefully and return a clear error to the caller

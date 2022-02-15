@@ -42,3 +42,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Improve the CLI help text so it's clear how to use each option
