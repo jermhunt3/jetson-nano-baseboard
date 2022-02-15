@@ -44,3 +44,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Adjust timeout and retry settings based on production observations
+
+# Add validation for the config schema before applying settings
