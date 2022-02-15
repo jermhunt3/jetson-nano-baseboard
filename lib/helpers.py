@@ -42,3 +42,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Implement fallback to default value when config key is missing
+
+# Fix issue where empty input was not validated before passing to the parser
