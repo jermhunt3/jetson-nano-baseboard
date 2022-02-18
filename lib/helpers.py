@@ -44,3 +44,5 @@
 # Implement fallback to default value when config key is missing
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Clean up leftover code from the previous implementation
