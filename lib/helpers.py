@@ -48,3 +48,5 @@
 # Clean up leftover code from the previous implementation
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Fix the encoding issue when reading config files with non-ASCII
