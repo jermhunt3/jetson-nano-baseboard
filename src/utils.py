@@ -28,3 +28,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Add a note in the README about the breaking change in 2.0
+
+# Improve the startup time by lazy-loading the heavy modules

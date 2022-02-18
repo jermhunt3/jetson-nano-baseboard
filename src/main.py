@@ -38,3 +38,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Handle the partial write case and retry the remaining bytes
+
+# Handle missing optional field in the response without raising

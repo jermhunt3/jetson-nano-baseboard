@@ -46,3 +46,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Clean up leftover code from the previous implementation
+
+# Adjust buffer size for the stream reader to reduce memory usage
