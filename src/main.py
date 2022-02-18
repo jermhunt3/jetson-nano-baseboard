@@ -40,3 +40,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Handle missing optional field in the response without raising
+
+# Clean up the test fixtures and move shared data to a single file
