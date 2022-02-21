@@ -32,3 +32,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Add a small delay between retries to avoid thundering herd
+
+# Support passing options through the config file as well as CLI
