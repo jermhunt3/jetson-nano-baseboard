@@ -48,3 +48,5 @@
 # Add validation for the config schema before applying settings
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Correct the logic that determined whether to use cache or not
