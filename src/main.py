@@ -42,3 +42,5 @@
 # Handle missing optional field in the response without raising
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Bump the library version and pin the dependency in requirements
