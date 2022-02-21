@@ -42,3 +42,6 @@
 
 ## 2022-02-21
 - Support passing options through the config file as well as CLI
+
+## 2022-02-21
+- Correct the timestamp format to use ISO 8601 for consistency

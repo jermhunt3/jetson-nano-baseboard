@@ -44,3 +44,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Bump the library version and pin the dependency in requirements
+
+# Refactor config loading into a separate module for better testability
