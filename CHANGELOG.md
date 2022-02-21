@@ -39,3 +39,6 @@
 
 ## 2022-01-25
 - Remove deprecated CLI flag and update docs to use the new option
+
+## 2022-02-21
+- Support passing options through the config file as well as CLI
