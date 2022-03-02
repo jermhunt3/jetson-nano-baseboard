@@ -116,3 +116,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Update the license file and add the new third-party notices
 
 - Improve error message when the required env var is not set
+
+- Update dependencies and resolve compatibility warning from pytest

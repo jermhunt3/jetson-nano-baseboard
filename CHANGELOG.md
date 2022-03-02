@@ -48,3 +48,6 @@
 
 ## 2022-03-02
 - Bump the version and tag the release in the repo
+
+## 2022-03-02
+- Add a comment explaining why we disable the linter on this line
