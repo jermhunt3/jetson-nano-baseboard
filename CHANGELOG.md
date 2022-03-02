@@ -45,3 +45,6 @@
 
 ## 2022-02-21
 - Correct the timestamp format to use ISO 8601 for consistency
+
+## 2022-03-02
+- Bump the version and tag the release in the repo

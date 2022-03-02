@@ -34,3 +34,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Support passing options through the config file as well as CLI
+
+# Adjust the queue size to prevent drops under burst traffic
