@@ -51,3 +51,6 @@
 
 ## 2022-03-02
 - Add a comment explaining why we disable the linter on this line
+
+## 2022-03-02
+- Add integration test that covers the full flow from request to response
