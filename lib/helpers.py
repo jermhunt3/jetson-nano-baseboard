@@ -54,3 +54,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Update the API docs with the new query parameters and examples
+
+# Correct the logic that determined whether to use cache or not
