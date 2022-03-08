@@ -54,3 +54,6 @@
 
 ## 2022-03-02
 - Add integration test that covers the full flow from request to response
+
+## 2022-03-08
+- Remove the experimental feature that didn't make it into the release
