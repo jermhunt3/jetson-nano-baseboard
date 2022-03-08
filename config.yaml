@@ -54,3 +54,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Improve performance by caching the result of the expensive lookup
