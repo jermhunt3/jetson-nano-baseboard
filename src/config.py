@@ -56,3 +56,5 @@
 # Support passing options through the config file as well as CLI
 
 # Correct typo in the error message shown when validation fails
+
+# Handle the case when the config file exists but is not readable
