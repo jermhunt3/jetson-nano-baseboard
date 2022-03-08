@@ -58,3 +58,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Handle the case when the config file exists but is not readable
+
+# Simplify error messages so they are actionable for the end user
