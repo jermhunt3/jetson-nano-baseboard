@@ -60,3 +60,6 @@
 
 ## 2022-03-08
 - Adjust the threshold so we only log when it's actually an issue
+
+## 2022-03-08
+- Update the contributing guide with the new review process
