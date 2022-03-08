@@ -57,3 +57,6 @@
 
 ## 2022-03-08
 - Remove the experimental feature that didn't make it into the release
+
+## 2022-03-08
+- Adjust the threshold so we only log when it's actually an issue

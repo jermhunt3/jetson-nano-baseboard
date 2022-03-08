@@ -54,3 +54,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Support passing options through the config file as well as CLI
+
+# Correct typo in the error message shown when validation fails
