@@ -56,3 +56,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Improve performance by caching the result of the expensive lookup
+
+# Correct the comparison that was using the wrong operator
