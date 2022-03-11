@@ -62,3 +62,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Remove the temporary debug endpoint before the release
+
+# Simplify error messages so they are actionable for the end user
