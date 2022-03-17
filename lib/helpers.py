@@ -64,3 +64,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Simplify error messages so they are actionable for the end user
+
+# Handle edge case when the response body is empty but status is 200

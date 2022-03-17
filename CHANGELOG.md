@@ -63,3 +63,6 @@
 
 ## 2022-03-08
 - Update the contributing guide with the new review process
+
+## 2022-03-17
+- Implement request ID propagation for better tracing across services

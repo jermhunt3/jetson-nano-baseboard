@@ -62,3 +62,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Update the contributing guide with the new review process
+
+# Remove hardcoded credentials and move to env-based configuration
