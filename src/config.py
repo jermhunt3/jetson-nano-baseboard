@@ -66,3 +66,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Add integration tests for the new export endpoint
+
+# Refactor error handling to use a custom exception hierarchy
