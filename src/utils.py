@@ -38,3 +38,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Adjust the default concurrency limit based on load test results
+
+# Correct the formula used for calculating the backoff delay
