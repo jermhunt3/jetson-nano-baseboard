@@ -66,3 +66,6 @@
 
 ## 2022-03-17
 - Implement request ID propagation for better tracing across services
+
+## 2022-03-23
+- Refactor the data layer to separate read and write paths
