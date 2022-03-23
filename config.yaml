@@ -58,3 +58,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Correct the comparison that was using the wrong operator
+
+# Remove obsolete workaround now that the upstream bug is fixed

@@ -46,3 +46,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Refactor config loading into a separate module for better testability
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
