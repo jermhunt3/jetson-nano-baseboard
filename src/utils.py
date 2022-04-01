@@ -44,3 +44,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Improve logging so we can trace requests through the pipeline in production
