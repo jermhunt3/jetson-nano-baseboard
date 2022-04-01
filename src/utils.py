@@ -42,3 +42,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Fix issue where empty input was not validated before passing to the parser

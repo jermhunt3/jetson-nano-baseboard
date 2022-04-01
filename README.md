@@ -122,3 +122,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Implement retry logic for the API client when the remote returns 5xx
 
 - Handle edge case when the response body is empty but status is 200
+
+- Bump dependency to get the security fix for the reported CVE

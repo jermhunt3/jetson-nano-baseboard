@@ -68,3 +68,5 @@
 # Add integration tests for the new export endpoint
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Add a comment explaining why we disable the linter on this line
