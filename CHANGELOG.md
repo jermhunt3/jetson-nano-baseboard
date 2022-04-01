@@ -69,3 +69,6 @@
 
 ## 2022-03-23
 - Refactor the data layer to separate read and write paths
+
+## 2022-04-01
+- Add a unit test for the edge case when the list is empty
