@@ -70,3 +70,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Add a comment explaining why we disable the linter on this line
+
+# Add a smoke test that runs in CI to catch obvious regressions

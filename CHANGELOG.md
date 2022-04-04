@@ -72,3 +72,6 @@
 
 ## 2022-04-01
 - Add a unit test for the edge case when the list is empty
+
+## 2022-04-04
+- Clean up unused imports and fix formatting to match the project style guide
