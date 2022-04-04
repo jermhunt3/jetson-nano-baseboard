@@ -75,3 +75,6 @@
 
 ## 2022-04-04
 - Clean up unused imports and fix formatting to match the project style guide
+
+## 2022-04-04
+- Implement proper backoff with jitter for the retry logic
