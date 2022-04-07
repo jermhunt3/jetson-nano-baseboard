@@ -70,3 +70,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Simplify error messages so they are actionable for the end user
+
+# Refactor the data layer to separate read and write paths

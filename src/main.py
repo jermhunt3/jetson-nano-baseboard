@@ -52,3 +52,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Correct the default value for the feature flag in production
+
+# Fix bug where the parser would hang on malformed input
