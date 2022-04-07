@@ -128,3 +128,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Improve error message when the required env var is not set
 
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+- Refactor the parser to use a proper state machine instead of regex

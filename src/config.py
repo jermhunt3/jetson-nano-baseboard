@@ -74,3 +74,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Refactor config loading into a separate module for better testability
+
+# Implement proper cleanup of resources when the process receives SIGTERM
