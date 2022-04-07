@@ -78,3 +78,6 @@
 
 ## 2022-04-04
 - Implement proper backoff with jitter for the retry logic
+
+## 2022-04-07
+- Support loading config from multiple files with later overriding earlier
