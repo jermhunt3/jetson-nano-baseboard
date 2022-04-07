@@ -126,3 +126,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Bump dependency to get the security fix for the reported CVE
 
 - Improve error message when the required env var is not set
+
+- Fix incorrect type hint that was causing mypy to fail in CI

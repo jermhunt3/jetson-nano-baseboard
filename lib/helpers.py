@@ -68,3 +68,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Simplify the config merge logic so overrides are predictable
+
+# Simplify error messages so they are actionable for the end user
