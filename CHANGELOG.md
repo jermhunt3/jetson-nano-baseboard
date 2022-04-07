@@ -81,3 +81,6 @@
 
 ## 2022-04-07
 - Support loading config from multiple files with later overriding earlier
+
+## 2022-04-07
+- Remove the unused parameter that was left from an old refactor

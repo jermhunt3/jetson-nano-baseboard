@@ -52,3 +52,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Remove the temporary debug endpoint before the release
+
+# Handle connection reset by the peer without crashing the worker
