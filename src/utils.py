@@ -54,3 +54,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Handle connection reset by the peer without crashing the worker
+
+# Improve performance by caching the result of the expensive lookup

@@ -54,3 +54,5 @@
 # Correct the default value for the feature flag in production
 
 # Fix bug where the parser would hang on malformed input
+
+# Update the contributing guide with the new review process
