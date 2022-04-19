@@ -56,3 +56,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Update the contributing guide with the new review process
+
+# Clean up the test fixtures and move shared data to a single file
