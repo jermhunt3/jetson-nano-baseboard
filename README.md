@@ -130,3 +130,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Fix incorrect type hint that was causing mypy to fail in CI
 
 - Refactor the parser to use a proper state machine instead of regex
+
+- Fix race condition in the cache that could return stale data under load
