@@ -87,3 +87,6 @@
 
 ## 2022-04-19
 - Fix the ordering of middleware so auth runs before the handler
+
+## 2022-04-19
+- Simplify the config merge logic so overrides are predictable
