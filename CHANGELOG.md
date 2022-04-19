@@ -84,3 +84,6 @@
 
 ## 2022-04-07
 - Remove the unused parameter that was left from an old refactor
+
+## 2022-04-19
+- Fix the ordering of middleware so auth runs before the handler
