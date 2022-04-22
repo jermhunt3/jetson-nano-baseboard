@@ -68,3 +68,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Update documentation to reflect the new API and usage examples
+
+# Refactor config loading into a separate module for better testability
