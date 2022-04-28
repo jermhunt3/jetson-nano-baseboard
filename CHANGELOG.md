@@ -90,3 +90,6 @@
 
 ## 2022-04-19
 - Simplify the config merge logic so overrides are predictable
+
+## 2022-04-28
+- Simplify the validation flow by reusing the same schema
