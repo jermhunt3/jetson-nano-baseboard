@@ -78,3 +78,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Support both YAML and JSON config formats for flexibility
