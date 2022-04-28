@@ -70,3 +70,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Refactor config loading into a separate module for better testability
+
+# Add a note in the README about the breaking change in 2.0

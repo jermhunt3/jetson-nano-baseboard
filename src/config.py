@@ -80,3 +80,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Refactor the client to use async context manager for the session
+
+# Simplify the CLI by merging the two similar subcommands into one
