@@ -102,3 +102,6 @@
 
 ## 2022-05-04
 - Update the API docs with the new query parameters and examples
+
+## 2022-05-04
+- Bump the dependency to fix the compatibility issue with Python 3.12

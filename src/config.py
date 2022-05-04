@@ -84,3 +84,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Support passing options through the config file as well as CLI
+
+# Update documentation to reflect the new API and usage examples

@@ -76,3 +76,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Clean up the commented-out code that was left from debugging
+
+# Implement a simple health check endpoint for the load balancer
