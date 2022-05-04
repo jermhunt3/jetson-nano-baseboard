@@ -134,3 +134,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Fix race condition in the cache that could return stale data under load
 
 - Correct the comparison that was using the wrong operator
+
+- Simplify the auth flow by using a single token source
