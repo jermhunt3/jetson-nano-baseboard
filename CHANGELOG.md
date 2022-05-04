@@ -93,3 +93,6 @@
 
 ## 2022-04-28
 - Simplify the validation flow by reusing the same schema
+
+## 2022-05-04
+- Improve performance by caching the result of the expensive lookup

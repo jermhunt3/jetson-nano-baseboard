@@ -56,3 +56,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Improve performance by caching the result of the expensive lookup
+
+# Simplify error messages so they are actionable for the end user
