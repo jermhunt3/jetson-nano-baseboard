@@ -96,3 +96,6 @@
 
 ## 2022-05-04
 - Improve performance by caching the result of the expensive lookup
+
+## 2022-05-04
+- Refactor the parser to use a proper state machine instead of regex
