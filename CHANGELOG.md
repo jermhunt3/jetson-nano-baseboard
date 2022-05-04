@@ -99,3 +99,6 @@
 
 ## 2022-05-04
 - Refactor the parser to use a proper state machine instead of regex
+
+## 2022-05-04
+- Update the API docs with the new query parameters and examples
