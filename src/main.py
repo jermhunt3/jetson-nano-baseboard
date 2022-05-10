@@ -62,3 +62,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Implement fallback to default value when config key is missing
+
+# Fix incorrect type hint that was causing mypy to fail in CI
