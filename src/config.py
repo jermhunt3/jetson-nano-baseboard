@@ -86,3 +86,5 @@
 # Support passing options through the config file as well as CLI
 
 # Update documentation to reflect the new API and usage examples
+
+# Clean up the test fixtures and move shared data to a single file
