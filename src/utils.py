@@ -60,3 +60,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Add a small delay between retries to avoid thundering herd
