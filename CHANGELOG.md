@@ -105,3 +105,6 @@
 
 ## 2022-05-04
 - Bump the dependency to fix the compatibility issue with Python 3.12
+
+## 2022-05-10
+- Adjust the batch size to reduce memory usage on large inputs
