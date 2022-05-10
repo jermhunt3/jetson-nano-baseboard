@@ -136,3 +136,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Correct the comparison that was using the wrong operator
 
 - Simplify the auth flow by using a single token source
+
+- Clean up the formatting and run the linter on the changed files

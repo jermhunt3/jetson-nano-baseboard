@@ -82,3 +82,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Remove redundant check that was already covered by the validator
+
+# Improve the startup time by lazy-loading the heavy modules
