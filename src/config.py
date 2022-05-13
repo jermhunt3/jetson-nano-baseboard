@@ -90,3 +90,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Handle edge case when the response body is empty but status is 200
+
+# Add a smoke test that runs in CI to catch obvious regressions
