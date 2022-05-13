@@ -86,3 +86,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Correct the default path used when no config file is specified
+
+# Handle missing optional field in the response without raising
