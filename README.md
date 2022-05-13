@@ -142,3 +142,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Adjust buffer size for the stream reader to reduce memory usage
 
 - Handle the duplicate key case by merging the values instead of failing
+
+- Implement a simple metrics endpoint for Prometheus scraping

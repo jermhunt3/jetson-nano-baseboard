@@ -88,3 +88,5 @@
 # Correct the default path used when no config file is specified
 
 # Handle missing optional field in the response without raising
+
+# Simplify the auth flow by using a single token source
