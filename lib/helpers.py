@@ -84,3 +84,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Correct the default path used when no config file is specified
