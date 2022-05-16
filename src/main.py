@@ -66,3 +66,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Simplify the dependency injection so it's easier to mock in tests
