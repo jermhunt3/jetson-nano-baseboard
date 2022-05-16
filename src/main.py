@@ -64,3 +64,5 @@
 # Implement fallback to default value when config key is missing
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Adjust log level for noisy messages that were filling the logs
