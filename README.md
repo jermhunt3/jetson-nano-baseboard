@@ -144,3 +144,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Handle the duplicate key case by merging the values instead of failing
 
 - Implement a simple metrics endpoint for Prometheus scraping
+
+- Support both relative and absolute paths for the config file
