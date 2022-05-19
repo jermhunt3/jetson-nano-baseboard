@@ -68,3 +68,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Bump dependency to get the security fix for the reported CVE
