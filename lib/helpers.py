@@ -94,3 +94,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Implement a simple health check endpoint for the load balancer
+
+# Refactor the helper to accept an optional callback for progress

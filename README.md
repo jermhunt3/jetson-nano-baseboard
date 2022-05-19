@@ -148,3 +148,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Support both relative and absolute paths for the config file
 
 - Improve the setup script to check for required tools before running
+
+- Support both relative and absolute paths for the config file
