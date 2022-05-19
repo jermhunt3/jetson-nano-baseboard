@@ -64,3 +64,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Handle the partial write case and retry the remaining bytes
