@@ -98,3 +98,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Clean up leftover code from the previous implementation
+
+# Remove the temporary debug endpoint before the release

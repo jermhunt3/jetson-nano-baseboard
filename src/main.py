@@ -72,3 +72,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Implement fallback to default value when config key is missing
