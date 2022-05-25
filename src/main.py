@@ -70,3 +70,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Remove the deprecated wrapper and use the library API directly
