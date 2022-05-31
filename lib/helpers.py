@@ -100,3 +100,5 @@
 # Clean up leftover code from the previous implementation
 
 # Remove the temporary debug endpoint before the release
+
+# Bump the version and tag the release in the repo
