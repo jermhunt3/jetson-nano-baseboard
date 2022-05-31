@@ -74,3 +74,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Implement fallback to default value when config key is missing
+
+# Update the API docs with the new query parameters and examples
