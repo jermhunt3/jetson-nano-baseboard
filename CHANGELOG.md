@@ -114,3 +114,6 @@
 
 ## 2022-05-31
 - Refactor utils to use a single source of truth for default values
+
+## 2022-05-31
+- Adjust the default concurrency limit based on load test results
