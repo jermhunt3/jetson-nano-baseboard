@@ -94,3 +94,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Clean up the TODO comments that were already addressed
+
+# Bump the library version and pin the dependency in requirements
