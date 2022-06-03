@@ -117,3 +117,6 @@
 
 ## 2022-05-31
 - Adjust the default concurrency limit based on load test results
+
+## 2022-06-03
+- Handle the duplicate key case by merging the values instead of failing

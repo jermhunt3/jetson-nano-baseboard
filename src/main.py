@@ -82,3 +82,5 @@
 # Clean up leftover code from the previous implementation
 
 # Remove the experimental feature that didn't make it into the release
+
+# Fix issue where empty input was not validated before passing to the parser
