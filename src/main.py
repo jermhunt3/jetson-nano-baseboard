@@ -78,3 +78,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Clean up leftover code from the previous implementation
