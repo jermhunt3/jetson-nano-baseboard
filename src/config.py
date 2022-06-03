@@ -96,3 +96,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Bump the library version and pin the dependency in requirements
+
+# Adjust log level for noisy messages that were filling the logs
