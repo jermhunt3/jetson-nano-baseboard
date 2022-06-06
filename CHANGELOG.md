@@ -123,3 +123,6 @@
 
 ## 2022-06-06
 - Implement request ID propagation for better tracing across services
+
+## 2022-06-06
+- Adjust buffer size for the stream reader to reduce memory usage
