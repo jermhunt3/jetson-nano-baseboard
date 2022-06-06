@@ -120,3 +120,6 @@
 
 ## 2022-06-03
 - Handle the duplicate key case by merging the values instead of failing
+
+## 2022-06-06
+- Implement request ID propagation for better tracing across services
