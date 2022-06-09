@@ -110,3 +110,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Handle connection reset by the peer without crashing the worker

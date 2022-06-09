@@ -156,3 +156,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Adjust the queue size to prevent drops under burst traffic
 
 - Correct the default so it matches what the documentation says
+
+- Handle the partial write case and retry the remaining bytes

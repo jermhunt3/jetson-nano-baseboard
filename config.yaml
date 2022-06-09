@@ -94,3 +94,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Fix the off-by-one error in the date range iterator
