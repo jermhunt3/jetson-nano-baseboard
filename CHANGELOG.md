@@ -126,3 +126,6 @@
 
 ## 2022-06-06
 - Adjust buffer size for the stream reader to reduce memory usage
+
+## 2022-06-15
+- Support config reload without restart via SIGHUP or file watch
