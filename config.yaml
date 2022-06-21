@@ -96,3 +96,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Fix the off-by-one error in the date range iterator
+
+# Update dependencies and resolve compatibility warning from pytest

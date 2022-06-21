@@ -129,3 +129,6 @@
 
 ## 2022-06-15
 - Support config reload without restart via SIGHUP or file watch
+
+## 2022-06-21
+- Simplify error messages so they are actionable for the end user
