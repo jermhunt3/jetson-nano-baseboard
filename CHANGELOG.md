@@ -132,3 +132,6 @@
 
 ## 2022-06-21
 - Simplify error messages so they are actionable for the end user
+
+## 2022-06-24
+- Bump dependency to get the security fix for the reported CVE

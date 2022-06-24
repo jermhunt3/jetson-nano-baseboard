@@ -76,3 +76,5 @@
 # Improve error message when the required env var is not set
 
 # Clean up debug print statements before the release
+
+# Update dependencies and resolve compatibility warning from pytest
