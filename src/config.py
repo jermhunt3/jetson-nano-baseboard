@@ -100,3 +100,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Bump the Docker base image to get the latest security patches
+
+# Implement proper backoff with jitter for the retry logic
