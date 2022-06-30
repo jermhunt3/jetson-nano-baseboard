@@ -135,3 +135,6 @@
 
 ## 2022-06-24
 - Bump dependency to get the security fix for the reported CVE
+
+## 2022-06-30
+- Support passing secrets via a separate file for security

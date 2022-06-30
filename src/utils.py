@@ -78,3 +78,5 @@
 # Clean up debug print statements before the release
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Add a comment explaining why we disable the linter on this line
