@@ -120,3 +120,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Handle the case when the external service returns an empty list
+
+# Add validation for the config schema before applying settings
