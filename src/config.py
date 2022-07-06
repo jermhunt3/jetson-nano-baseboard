@@ -102,3 +102,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Implement proper backoff with jitter for the retry logic
+
+# Update documentation to reflect the new API and usage examples

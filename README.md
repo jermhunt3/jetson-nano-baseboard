@@ -158,3 +158,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Correct the default so it matches what the documentation says
 
 - Handle the partial write case and retry the remaining bytes
+
+- Refactor exports so the public API is clearer and easier to use
