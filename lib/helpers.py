@@ -118,3 +118,5 @@
 # Update the contributing guide with the new review process
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Handle the case when the external service returns an empty list

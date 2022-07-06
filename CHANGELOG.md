@@ -138,3 +138,6 @@
 
 ## 2022-06-30
 - Support passing secrets via a separate file for security
+
+## 2022-07-06
+- Implement a simple health check endpoint for the load balancer

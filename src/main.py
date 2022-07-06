@@ -88,3 +88,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Support optional config file path via env var for easier deployment
+
+# Refactor the main entry point to make it easier to test
