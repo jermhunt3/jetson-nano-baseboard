@@ -104,3 +104,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Update documentation to reflect the new API and usage examples
+
+# Improve the setup script to check for required tools before running

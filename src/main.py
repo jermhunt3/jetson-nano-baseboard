@@ -90,3 +90,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Refactor the main entry point to make it easier to test
+
+# Adjust the batch size to reduce memory usage on large inputs
