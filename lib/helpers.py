@@ -124,3 +124,5 @@
 # Add validation for the config schema before applying settings
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Improve logging so we can trace requests through the pipeline in production

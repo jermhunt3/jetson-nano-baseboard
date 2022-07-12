@@ -106,3 +106,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Improve the setup script to check for required tools before running
+
+# Fix the encoding issue when reading config files with non-ASCII
