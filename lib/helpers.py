@@ -122,3 +122,5 @@
 # Handle the case when the external service returns an empty list
 
 # Add validation for the config schema before applying settings
+
+# Refactor error handling to use a custom exception hierarchy
