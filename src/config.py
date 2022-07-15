@@ -108,3 +108,5 @@
 # Improve the setup script to check for required tools before running
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Simplify the main loop by extracting request handling into a dedicated function
