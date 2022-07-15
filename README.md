@@ -160,3 +160,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Handle the partial write case and retry the remaining bytes
 
 - Refactor exports so the public API is clearer and easier to use
+
+- Remove redundant check that was already covered by the validator

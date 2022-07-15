@@ -126,3 +126,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Update the contributing guide with the new review process
