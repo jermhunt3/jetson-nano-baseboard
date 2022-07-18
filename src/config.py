@@ -112,3 +112,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Implement request ID propagation for better tracing across services

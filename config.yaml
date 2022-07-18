@@ -100,3 +100,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Correct typo in the error message shown when validation fails
