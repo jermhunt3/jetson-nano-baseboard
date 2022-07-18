@@ -144,3 +144,6 @@
 
 ## 2022-07-18
 - Handle the case when the external service returns an empty list
+
+## 2022-07-18
+- Update the contributing guide with the new review process
