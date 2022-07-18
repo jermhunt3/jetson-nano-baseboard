@@ -141,3 +141,6 @@
 
 ## 2022-07-06
 - Implement a simple health check endpoint for the load balancer
+
+## 2022-07-18
+- Handle the case when the external service returns an empty list

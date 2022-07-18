@@ -162,3 +162,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Refactor exports so the public API is clearer and easier to use
 
 - Remove redundant check that was already covered by the validator
+
+- Clean up unused imports and fix formatting to match the project style guide

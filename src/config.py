@@ -110,3 +110,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
