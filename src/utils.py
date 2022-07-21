@@ -86,3 +86,5 @@
 # Correct the default value for the feature flag in production
 
 # Correct typo in the error message shown when validation fails
+
+# Refactor the main entry point to make it easier to test

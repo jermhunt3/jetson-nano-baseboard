@@ -147,3 +147,6 @@
 
 ## 2022-07-18
 - Update the contributing guide with the new review process
+
+## 2022-07-21
+- Refactor the helper to accept an optional callback for progress

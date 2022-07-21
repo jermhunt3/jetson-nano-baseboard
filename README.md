@@ -164,3 +164,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Remove redundant check that was already covered by the validator
 
 - Clean up unused imports and fix formatting to match the project style guide
+
+- Add validation for the config schema before applying settings
