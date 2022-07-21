@@ -128,3 +128,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Update the contributing guide with the new review process
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
