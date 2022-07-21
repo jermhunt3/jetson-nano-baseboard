@@ -130,3 +130,5 @@
 # Update the contributing guide with the new review process
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Fix incorrect type hint that was causing mypy to fail in CI

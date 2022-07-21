@@ -92,3 +92,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Update README with installation steps and environment variable documentation
