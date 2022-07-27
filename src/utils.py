@@ -88,3 +88,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Refactor the main entry point to make it easier to test
+
+# Correct the formula used for calculating the backoff delay

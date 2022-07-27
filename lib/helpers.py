@@ -132,3 +132,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Refactor the client to use async context manager for the session
