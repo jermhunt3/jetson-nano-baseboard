@@ -90,3 +90,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Correct the formula used for calculating the backoff delay
+
+# Fix issue where empty input was not validated before passing to the parser
