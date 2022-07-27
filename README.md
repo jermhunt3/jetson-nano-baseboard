@@ -166,3 +166,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Clean up unused imports and fix formatting to match the project style guide
 
 - Add validation for the config schema before applying settings
+
+- Adjust the pool size to match the actual concurrency we need
