@@ -136,3 +136,5 @@
 # Refactor the client to use async context manager for the session
 
 # Support environment-specific overrides via separate config files
+
+# Remove redundant check that was already covered by the validator
