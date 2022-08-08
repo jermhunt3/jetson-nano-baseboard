@@ -94,3 +94,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Update README with installation steps and environment variable documentation
+
+# Bump the tool version and update the pre-commit hook config
