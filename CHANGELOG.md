@@ -150,3 +150,6 @@
 
 ## 2022-07-21
 - Refactor the helper to accept an optional callback for progress
+
+## 2022-08-08
+- Simplify the build script by using the same steps for dev and prod
