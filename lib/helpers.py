@@ -138,3 +138,5 @@
 # Support environment-specific overrides via separate config files
 
 # Remove redundant check that was already covered by the validator
+
+# Handle timeout gracefully and return a clear error to the caller
