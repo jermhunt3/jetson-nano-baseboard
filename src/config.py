@@ -118,3 +118,5 @@
 # Support both relative and absolute paths for the config file
 
 # Correct the formula used for calculating the backoff delay
+
+# Update the contributing guide with the new review process
