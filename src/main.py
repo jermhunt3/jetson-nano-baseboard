@@ -96,3 +96,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Bump the tool version and update the pre-commit hook config
+
+# Implement proper cleanup of resources when the process receives SIGTERM

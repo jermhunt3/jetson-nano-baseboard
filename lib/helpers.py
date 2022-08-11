@@ -140,3 +140,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Implement a simple health check endpoint for the load balancer
