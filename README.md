@@ -170,3 +170,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Adjust the pool size to match the actual concurrency we need
 
 - Bump the version and tag the release in the repo
+
+- Implement retry logic for the API client when the remote returns 5xx
