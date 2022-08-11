@@ -98,3 +98,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Handle missing optional field in the response without raising

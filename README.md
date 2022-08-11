@@ -168,3 +168,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Add validation for the config schema before applying settings
 
 - Adjust the pool size to match the actual concurrency we need
+
+- Bump the version and tag the release in the repo
