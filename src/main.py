@@ -104,3 +104,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Simplify error messages so they are actionable for the end user
+
+# Remove redundant check that was already covered by the validator
