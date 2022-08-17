@@ -102,3 +102,5 @@
 # Handle missing optional field in the response without raising
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Simplify error messages so they are actionable for the end user

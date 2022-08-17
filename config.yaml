@@ -112,3 +112,5 @@
 # Update the contributing guide with the new review process
 
 # Refactor config loading into a separate module for better testability
+
+# Remove the unused parameter that was left from an old refactor

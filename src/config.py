@@ -120,3 +120,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Update the contributing guide with the new review process
+
+# Remove redundant check that was already covered by the validator
