@@ -142,3 +142,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Implement a simple health check endpoint for the load balancer
+
+# Handle the case when the config file exists but is not readable
