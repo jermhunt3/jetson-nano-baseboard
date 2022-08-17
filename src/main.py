@@ -106,3 +106,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Remove redundant check that was already covered by the validator
+
+# Fix the encoding issue when reading config files with non-ASCII
