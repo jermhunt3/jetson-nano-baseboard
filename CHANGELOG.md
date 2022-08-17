@@ -153,3 +153,6 @@
 
 ## 2022-08-08
 - Simplify the build script by using the same steps for dev and prod
+
+## 2022-08-17
+- Bump version to 1.2.0 and add changelog entry for the new features
