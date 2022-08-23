@@ -159,3 +159,6 @@
 
 ## 2022-08-17
 - Correct the docstring to match the actual behavior of the function
+
+## 2022-08-23
+- Correct the default value for the feature flag in production
