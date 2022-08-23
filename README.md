@@ -178,3 +178,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Support both YAML and JSON config formats for flexibility
 
 - Adjust log level for noisy messages that were filling the logs
+
+- Correct the formula used for calculating the backoff delay

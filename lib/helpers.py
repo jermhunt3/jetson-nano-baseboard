@@ -144,3 +144,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Handle the case when the config file exists but is not readable
+
+# Simplify the main loop by extracting request handling into a dedicated function
