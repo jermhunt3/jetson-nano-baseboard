@@ -180,3 +180,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Adjust log level for noisy messages that were filling the logs
 
 - Correct the formula used for calculating the backoff delay
+
+- Clean up the formatting and run the linter on the changed files
