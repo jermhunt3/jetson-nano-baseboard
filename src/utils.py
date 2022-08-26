@@ -98,3 +98,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Implement retry logic for the API client when the remote returns 5xx

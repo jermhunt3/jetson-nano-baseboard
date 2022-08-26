@@ -162,3 +162,6 @@
 
 ## 2022-08-23
 - Correct the default value for the feature flag in production
+
+## 2022-08-26
+- Clean up the commented-out code that was left from debugging
