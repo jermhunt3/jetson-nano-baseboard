@@ -116,3 +116,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Add a unit test for the edge case when the list is empty
