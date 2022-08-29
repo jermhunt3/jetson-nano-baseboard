@@ -108,3 +108,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Refactor the client to use async context manager for the session
