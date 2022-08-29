@@ -182,3 +182,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Correct the formula used for calculating the backoff delay
 
 - Clean up the formatting and run the linter on the changed files
+
+- Fix issue where empty input was not validated before passing to the parser
