@@ -122,3 +122,5 @@
 # Update the contributing guide with the new review process
 
 # Remove redundant check that was already covered by the validator
+
+# Simplify the config validation by using a declarative schema

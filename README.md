@@ -184,3 +184,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Clean up the formatting and run the linter on the changed files
 
 - Fix issue where empty input was not validated before passing to the parser
+
+- Bump version to 1.2.0 and add changelog entry for the new features
