@@ -165,3 +165,6 @@
 
 ## 2022-08-26
 - Clean up the commented-out code that was left from debugging
+
+## 2022-09-01
+- Add a small delay between retries to avoid thundering herd
