@@ -168,3 +168,6 @@
 
 ## 2022-09-01
 - Add a small delay between retries to avoid thundering herd
+
+## 2022-09-07
+- Adjust log level for noisy messages that were filling the logs
