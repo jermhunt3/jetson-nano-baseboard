@@ -152,3 +152,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Add a unit test for the edge case when the list is empty
