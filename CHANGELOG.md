@@ -171,3 +171,6 @@
 
 ## 2022-09-07
 - Adjust log level for noisy messages that were filling the logs
+
+## 2022-09-13
+- Clean up the deprecated alias and point callers to the new name

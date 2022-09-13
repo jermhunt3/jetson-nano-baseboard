@@ -122,3 +122,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Remove obsolete workaround now that the upstream bug is fixed
