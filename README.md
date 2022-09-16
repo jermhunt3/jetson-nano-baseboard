@@ -192,3 +192,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Improve error message when the required env var is not set
 
 - Adjust timeout and retry settings based on production observations
+
+- Handle the redirect response and follow it to get the final resource
