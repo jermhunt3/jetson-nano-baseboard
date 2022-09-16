@@ -188,3 +188,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Bump version to 1.2.0 and add changelog entry for the new features
 
 - Bump the library version and pin the dependency in requirements
+
+- Improve error message when the required env var is not set
