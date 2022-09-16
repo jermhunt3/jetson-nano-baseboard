@@ -174,3 +174,6 @@
 
 ## 2022-09-13
 - Clean up the deprecated alias and point callers to the new name
+
+## 2022-09-16
+- Adjust the batch size to reduce memory usage on large inputs
