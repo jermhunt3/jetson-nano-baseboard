@@ -190,3 +190,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Bump the library version and pin the dependency in requirements
 
 - Improve error message when the required env var is not set
+
+- Adjust timeout and retry settings based on production observations
