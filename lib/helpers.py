@@ -156,3 +156,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Support loading config from multiple files with later overriding earlier

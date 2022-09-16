@@ -126,3 +126,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
