@@ -177,3 +177,6 @@
 
 ## 2022-09-16
 - Adjust the batch size to reduce memory usage on large inputs
+
+## 2022-09-19
+- Update the example config with all available options and comments
