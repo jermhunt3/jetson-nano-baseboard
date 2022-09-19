@@ -128,3 +128,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Simplify the config merge logic so overrides are predictable
