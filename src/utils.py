@@ -102,3 +102,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Bump the Docker base image to get the latest security patches
+
+# Handle the case when the external service returns an empty list
