@@ -180,3 +180,6 @@
 
 ## 2022-09-19
 - Update the example config with all available options and comments
+
+## 2022-09-22
+- Clean up the deprecated alias and point callers to the new name
