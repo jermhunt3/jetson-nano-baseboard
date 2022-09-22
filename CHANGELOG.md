@@ -183,3 +183,6 @@
 
 ## 2022-09-22
 - Clean up the deprecated alias and point callers to the new name
+
+## 2022-09-22
+- Adjust default timeout value to prevent premature connection drops

@@ -114,3 +114,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Bump the library version and pin the dependency in requirements
+
+# Improve the startup time by lazy-loading the heavy modules
