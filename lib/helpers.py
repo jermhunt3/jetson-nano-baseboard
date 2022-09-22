@@ -158,3 +158,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Support loading config from multiple files with later overriding earlier
+
+# Adjust the threshold so we only log when it's actually an issue

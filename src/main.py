@@ -112,3 +112,5 @@
 # Refactor the client to use async context manager for the session
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Bump the library version and pin the dependency in requirements

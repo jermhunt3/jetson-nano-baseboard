@@ -194,3 +194,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Adjust timeout and retry settings based on production observations
 
 - Handle the redirect response and follow it to get the final resource
+
+- Refactor the data layer to separate read and write paths
