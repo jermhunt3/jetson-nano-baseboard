@@ -160,3 +160,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Correct the default path used when no config file is specified
