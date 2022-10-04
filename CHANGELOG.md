@@ -186,3 +186,6 @@
 
 ## 2022-09-22
 - Adjust default timeout value to prevent premature connection drops
+
+## 2022-10-04
+- Adjust default timeout value to prevent premature connection drops
