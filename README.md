@@ -196,3 +196,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Handle the redirect response and follow it to get the final resource
 
 - Refactor the data layer to separate read and write paths
+
+- Simplify the config validation by using a declarative schema
