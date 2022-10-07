@@ -104,3 +104,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Handle the case when the external service returns an empty list
+
+# Update the API docs with the new query parameters and examples

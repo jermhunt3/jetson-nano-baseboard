@@ -128,3 +128,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Update the example config with all available options and comments
+
+# Implement request ID propagation for better tracing across services
