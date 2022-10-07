@@ -116,3 +116,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Remove hardcoded credentials and move to env-based configuration

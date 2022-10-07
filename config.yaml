@@ -126,3 +126,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Update the example config with all available options and comments
