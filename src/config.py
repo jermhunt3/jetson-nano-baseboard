@@ -136,3 +136,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Implement proper cleanup of resources when the process receives SIGTERM

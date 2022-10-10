@@ -166,3 +166,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Handle the case when the config file exists but is not readable
+
+# Bump the Docker base image to get the latest security patches

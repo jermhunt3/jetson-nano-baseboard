@@ -118,3 +118,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Improve performance by caching the result of the expensive lookup
