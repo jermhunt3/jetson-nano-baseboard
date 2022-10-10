@@ -164,3 +164,5 @@
 # Correct the default path used when no config file is specified
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Handle the case when the config file exists but is not readable
