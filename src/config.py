@@ -138,3 +138,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Bump version to 1.2.0 and add changelog entry for the new features
