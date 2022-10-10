@@ -198,3 +198,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Refactor the data layer to separate read and write paths
 
 - Simplify the config validation by using a declarative schema
+
+- Add a note in the README about the breaking change in 2.0
