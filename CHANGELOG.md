@@ -192,3 +192,6 @@
 
 ## 2022-10-07
 - Improve performance by caching the result of the expensive lookup
+
+## 2022-10-13
+- Support environment-specific overrides via separate config files
