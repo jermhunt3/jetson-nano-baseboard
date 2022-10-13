@@ -140,3 +140,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Handle the case when the config file exists but is not readable

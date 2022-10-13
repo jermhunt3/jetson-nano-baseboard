@@ -200,3 +200,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Simplify the config validation by using a declarative schema
 
 - Add a note in the README about the breaking change in 2.0
+
+- Remove the feature flag now that the feature is fully rolled out
