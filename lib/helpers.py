@@ -168,3 +168,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Bump the Docker base image to get the latest security patches
+
+# Handle missing optional field in the response without raising
