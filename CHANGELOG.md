@@ -198,3 +198,6 @@
 
 ## 2022-10-13
 - Simplify the CLI by merging the two similar subcommands into one
+
+## 2022-10-25
+- Support environment-specific overrides via separate config files
