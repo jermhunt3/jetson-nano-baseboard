@@ -132,3 +132,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Refactor config loading into a separate module for better testability
+
+# Simplify the config validation by using a declarative schema
