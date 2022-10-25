@@ -170,3 +170,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Handle missing optional field in the response without raising
+
+# Refactor the helper to accept an optional callback for progress
