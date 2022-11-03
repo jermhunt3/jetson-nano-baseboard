@@ -120,3 +120,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Improve performance by caching the result of the expensive lookup
+
+# Clean up the deprecated alias and point callers to the new name

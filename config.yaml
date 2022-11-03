@@ -134,3 +134,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Simplify the config validation by using a declarative schema
+
+# Adjust buffer size for the stream reader to reduce memory usage
