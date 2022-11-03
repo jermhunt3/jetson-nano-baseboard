@@ -144,3 +144,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Refactor utils to use a single source of truth for default values

@@ -201,3 +201,6 @@
 
 ## 2022-10-25
 - Support environment-specific overrides via separate config files
+
+## 2022-11-03
+- Refactor the parser to use a proper state machine instead of regex
