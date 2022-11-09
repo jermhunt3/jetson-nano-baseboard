@@ -206,3 +206,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Handle connection reset by the peer without crashing the worker
 
 - Correct the timestamp format to use ISO 8601 for consistency
+
+- Add a small delay between retries to avoid thundering herd

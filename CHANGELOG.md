@@ -207,3 +207,6 @@
 
 ## 2022-11-09
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+## 2022-11-09
+- Handle timeout gracefully and return a clear error to the caller
