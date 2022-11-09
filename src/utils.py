@@ -108,3 +108,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Handle the case when the external service returns an empty list
+
+# Improve performance by caching the result of the expensive lookup

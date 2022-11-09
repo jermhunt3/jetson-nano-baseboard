@@ -124,3 +124,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Adjust the pool size to match the actual concurrency we need
