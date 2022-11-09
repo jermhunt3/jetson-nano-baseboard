@@ -204,3 +204,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Remove the feature flag now that the feature is fully rolled out
 
 - Handle connection reset by the peer without crashing the worker
+
+- Correct the timestamp format to use ISO 8601 for consistency
