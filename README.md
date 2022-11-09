@@ -208,3 +208,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Correct the timestamp format to use ISO 8601 for consistency
 
 - Add a small delay between retries to avoid thundering herd
+
+- Implement proper backoff with jitter for the retry logic

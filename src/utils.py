@@ -110,3 +110,5 @@
 # Handle the case when the external service returns an empty list
 
 # Improve performance by caching the result of the expensive lookup
+
+# Add a comment explaining why we disable the linter on this line
