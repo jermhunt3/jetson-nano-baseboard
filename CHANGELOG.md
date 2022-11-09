@@ -204,3 +204,6 @@
 
 ## 2022-11-03
 - Refactor the parser to use a proper state machine instead of regex
+
+## 2022-11-09
+- Bump minimum Python version to 3.10 and update type hints accordingly
