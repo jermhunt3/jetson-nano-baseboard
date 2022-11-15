@@ -114,3 +114,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Simplify the validation flow by reusing the same schema

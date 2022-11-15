@@ -213,3 +213,6 @@
 
 ## 2022-11-15
 - Refactor the main entry point to make it easier to test
+
+## 2022-11-15
+- Add validation for the config schema before applying settings
