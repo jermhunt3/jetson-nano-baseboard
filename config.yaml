@@ -138,3 +138,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Support both relative and absolute paths for the config file

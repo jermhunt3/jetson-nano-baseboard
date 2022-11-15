@@ -212,3 +212,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Implement proper backoff with jitter for the retry logic
 
 - Add a small delay between retries to avoid thundering herd
+
+- Fix the off-by-one error in the date range iterator

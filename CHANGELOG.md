@@ -210,3 +210,6 @@
 
 ## 2022-11-09
 - Handle timeout gracefully and return a clear error to the caller
+
+## 2022-11-15
+- Refactor the main entry point to make it easier to test
