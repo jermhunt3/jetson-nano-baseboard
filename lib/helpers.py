@@ -178,3 +178,5 @@
 # Correct the default value for the feature flag in production
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Correct the comparison that was using the wrong operator

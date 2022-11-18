@@ -216,3 +216,6 @@
 
 ## 2022-11-15
 - Add validation for the config schema before applying settings
+
+## 2022-11-18
+- Fix the test that was flaky due to reliance on system time
