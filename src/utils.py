@@ -122,3 +122,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Support passing options through the config file as well as CLI

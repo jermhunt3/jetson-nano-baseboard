@@ -128,3 +128,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Improve the error recovery when the database connection is lost
