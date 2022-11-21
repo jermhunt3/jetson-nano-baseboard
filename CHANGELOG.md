@@ -219,3 +219,6 @@
 
 ## 2022-11-18
 - Fix the test that was flaky due to reliance on system time
+
+## 2022-11-21
+- Remove deprecated CLI flag and update docs to use the new option
