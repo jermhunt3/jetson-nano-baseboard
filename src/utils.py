@@ -126,3 +126,5 @@
 # Support passing options through the config file as well as CLI
 
 # Handle the case when the external service returns an empty list
+
+# Handle the case when the external service returns an empty list

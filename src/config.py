@@ -150,3 +150,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Clean up duplicate logic between the sync and async code paths
