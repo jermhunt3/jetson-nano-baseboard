@@ -214,3 +214,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Add a small delay between retries to avoid thundering herd
 
 - Fix the off-by-one error in the date range iterator
+
+- Handle edge case when the response body is empty but status is 200

@@ -180,3 +180,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Correct the comparison that was using the wrong operator
+
+# Adjust timeout and retry settings based on production observations
