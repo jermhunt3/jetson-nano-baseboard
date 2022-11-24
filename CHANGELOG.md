@@ -222,3 +222,6 @@
 
 ## 2022-11-21
 - Remove deprecated CLI flag and update docs to use the new option
+
+## 2022-11-24
+- Handle the duplicate key case by merging the values instead of failing
