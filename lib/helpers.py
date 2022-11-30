@@ -182,3 +182,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Adjust timeout and retry settings based on production observations
+
+# Improve the default config so it works out of the box for dev
