@@ -128,3 +128,5 @@
 # Handle the case when the external service returns an empty list
 
 # Handle the case when the external service returns an empty list
+
+# Clean up the deprecated alias and point callers to the new name

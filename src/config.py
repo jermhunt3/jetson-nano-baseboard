@@ -152,3 +152,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Handle the case when the config file exists but is not readable
