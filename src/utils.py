@@ -130,3 +130,5 @@
 # Handle the case when the external service returns an empty list
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Fix race condition in the cache that could return stale data under load
