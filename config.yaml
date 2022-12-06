@@ -146,3 +146,5 @@
 # Simplify the auth flow by using a single token source
 
 # Implement fallback to default value when config key is missing
+
+# Simplify the config validation by using a declarative schema
