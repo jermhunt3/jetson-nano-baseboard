@@ -132,3 +132,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Implement request ID propagation for better tracing across services
+
+# Adjust the pool size to match the actual concurrency we need

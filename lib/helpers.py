@@ -186,3 +186,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Clean up leftover code from the previous implementation
+
+# Remove the feature flag now that the feature is fully rolled out

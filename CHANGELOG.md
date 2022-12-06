@@ -225,3 +225,6 @@
 
 ## 2022-11-24
 - Handle the duplicate key case by merging the values instead of failing
+
+## 2022-12-06
+- Bump the Docker base image to get the latest security patches
