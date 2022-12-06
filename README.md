@@ -218,3 +218,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Handle edge case when the response body is empty but status is 200
 
 - Remove the unused parameter that was left from an old refactor
+
+- Remove obsolete workaround now that the upstream bug is fixed
