@@ -222,3 +222,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Remove obsolete workaround now that the upstream bug is fixed
 
 - Implement proper backoff with jitter for the retry logic
+
+- Remove the experimental feature that didn't make it into the release
