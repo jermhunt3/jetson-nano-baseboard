@@ -220,3 +220,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Remove the unused parameter that was left from an old refactor
 
 - Remove obsolete workaround now that the upstream bug is fixed
+
+- Implement proper backoff with jitter for the retry logic
