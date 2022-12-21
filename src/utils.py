@@ -136,3 +136,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Correct the timestamp format to use ISO 8601 for consistency
