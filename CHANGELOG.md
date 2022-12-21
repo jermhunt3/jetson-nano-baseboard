@@ -231,3 +231,6 @@
 
 ## 2022-12-21
 - Handle the case when the external service returns an empty list
+
+## 2022-12-21
+- Bump the dependency to fix the compatibility issue with Python 3.12

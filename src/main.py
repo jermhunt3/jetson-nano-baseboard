@@ -134,3 +134,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Simplify the build script by using the same steps for dev and prod

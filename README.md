@@ -226,3 +226,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Remove the experimental feature that didn't make it into the release
 
 - Improve the error recovery when the database connection is lost
+
+- Remove deprecated CLI flag and update docs to use the new option
