@@ -228,3 +228,6 @@
 
 ## 2022-12-06
 - Bump the Docker base image to get the latest security patches
+
+## 2022-12-21
+- Handle the case when the external service returns an empty list

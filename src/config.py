@@ -158,3 +158,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Adjust the batch size to reduce memory usage on large inputs

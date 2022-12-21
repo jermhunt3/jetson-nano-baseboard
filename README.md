@@ -224,3 +224,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Implement proper backoff with jitter for the retry logic
 
 - Remove the experimental feature that didn't make it into the release
+
+- Improve the error recovery when the database connection is lost
