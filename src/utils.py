@@ -134,3 +134,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Support optional config file path via env var for easier deployment
+
+# Implement proper cleanup of resources when the process receives SIGTERM

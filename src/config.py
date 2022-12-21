@@ -156,3 +156,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Correct the formula used for calculating the backoff delay
+
+# Remove deprecated CLI flag and update docs to use the new option
