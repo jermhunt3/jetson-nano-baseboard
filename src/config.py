@@ -160,3 +160,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Refactor error handling to use a custom exception hierarchy
