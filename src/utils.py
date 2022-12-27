@@ -142,3 +142,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Correct typo in the error message shown when validation fails

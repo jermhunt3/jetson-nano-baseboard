@@ -150,3 +150,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Bump dependency to get the security fix for the reported CVE
