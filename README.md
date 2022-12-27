@@ -228,3 +228,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Improve the error recovery when the database connection is lost
 
 - Remove deprecated CLI flag and update docs to use the new option
+
+- Correct typo in the error message shown when validation fails

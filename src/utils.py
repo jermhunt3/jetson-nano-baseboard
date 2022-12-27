@@ -144,3 +144,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Correct typo in the error message shown when validation fails
+
+# Support custom headers in the client for API key or auth tokens
