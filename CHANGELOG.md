@@ -237,3 +237,6 @@
 
 ## 2022-12-27
 - Bump the tool version and update the pre-commit hook config
+
+## 2022-12-27
+- Support optional config file path via env var for easier deployment
