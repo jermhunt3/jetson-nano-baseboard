@@ -148,3 +148,5 @@
 # Implement fallback to default value when config key is missing
 
 # Simplify the config validation by using a declarative schema
+
+# Support config reload without restart via SIGHUP or file watch

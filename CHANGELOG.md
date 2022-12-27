@@ -234,3 +234,6 @@
 
 ## 2022-12-21
 - Bump the dependency to fix the compatibility issue with Python 3.12
+
+## 2022-12-27
+- Bump the tool version and update the pre-commit hook config
