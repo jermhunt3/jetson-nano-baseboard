@@ -138,3 +138,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Improve the error recovery when the database connection is lost
+
+# Clean up debug print statements before the release

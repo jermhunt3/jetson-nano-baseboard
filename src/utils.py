@@ -146,3 +146,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Support custom headers in the client for API key or auth tokens
+
+# Simplify the build script by using the same steps for dev and prod
