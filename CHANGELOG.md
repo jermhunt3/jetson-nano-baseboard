@@ -240,3 +240,6 @@
 
 ## 2022-12-27
 - Support optional config file path via env var for easier deployment
+
+## 2022-12-30
+- Clean up the test fixtures and move shared data to a single file

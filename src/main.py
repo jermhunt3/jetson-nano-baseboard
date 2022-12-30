@@ -140,3 +140,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Clean up debug print statements before the release
+
+# Implement a simple metrics endpoint for Prometheus scraping

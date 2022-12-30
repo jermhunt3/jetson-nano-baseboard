@@ -150,3 +150,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Support passing options through the config file as well as CLI
+
+# Fix the ordering of middleware so auth runs before the handler
