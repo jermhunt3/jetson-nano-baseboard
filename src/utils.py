@@ -152,3 +152,5 @@
 # Support passing options through the config file as well as CLI
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Handle the partial write case and retry the remaining bytes

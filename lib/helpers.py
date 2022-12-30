@@ -192,3 +192,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Handle connection reset by the peer without crashing the worker
+
+# Correct the docstring to match the actual behavior of the function

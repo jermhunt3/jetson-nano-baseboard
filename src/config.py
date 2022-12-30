@@ -162,3 +162,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Handle edge case when the response body is empty but status is 200
