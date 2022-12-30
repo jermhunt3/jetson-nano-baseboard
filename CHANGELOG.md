@@ -243,3 +243,6 @@
 
 ## 2022-12-30
 - Clean up the test fixtures and move shared data to a single file
+
+## 2022-12-30
+- Remove obsolete workaround now that the upstream bug is fixed

@@ -230,3 +230,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Remove deprecated CLI flag and update docs to use the new option
 
 - Correct typo in the error message shown when validation fails
+
+- Handle edge case when the response body is empty but status is 200
