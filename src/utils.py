@@ -154,3 +154,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Handle the partial write case and retry the remaining bytes
+
+# Refactor the helper to accept an optional callback for progress

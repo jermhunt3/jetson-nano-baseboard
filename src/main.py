@@ -142,3 +142,5 @@
 # Clean up debug print statements before the release
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
