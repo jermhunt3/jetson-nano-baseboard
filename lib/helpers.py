@@ -194,3 +194,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Correct the docstring to match the actual behavior of the function
+
+# Remove hardcoded credentials and move to env-based configuration

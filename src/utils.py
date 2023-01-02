@@ -156,3 +156,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Refactor the helper to accept an optional callback for progress
+
+# Implement fallback to default value when config key is missing

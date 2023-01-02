@@ -164,3 +164,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Handle edge case when the response body is empty but status is 200
+
+# Fix issue where empty input was not validated before passing to the parser
