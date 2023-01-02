@@ -196,3 +196,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Support passing options through the config file as well as CLI
