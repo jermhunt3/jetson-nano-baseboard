@@ -232,3 +232,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Correct typo in the error message shown when validation fails
 
 - Handle edge case when the response body is empty but status is 200
+
+- Bump dependency to get the security fix for the reported CVE
