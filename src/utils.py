@@ -160,3 +160,5 @@
 # Implement fallback to default value when config key is missing
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Improve the error recovery when the database connection is lost
