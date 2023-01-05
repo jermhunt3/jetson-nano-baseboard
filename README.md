@@ -234,3 +234,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Handle edge case when the response body is empty but status is 200
 
 - Bump dependency to get the security fix for the reported CVE
+
+- Improve performance by caching the result of the expensive lookup
