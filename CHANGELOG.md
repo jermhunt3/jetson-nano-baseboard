@@ -246,3 +246,6 @@
 
 ## 2022-12-30
 - Remove obsolete workaround now that the upstream bug is fixed
+
+## 2023-01-05
+- Correct the timestamp format to use ISO 8601 for consistency

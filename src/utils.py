@@ -158,3 +158,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Implement fallback to default value when config key is missing
+
+# Handle timeout gracefully and return a clear error to the caller
