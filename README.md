@@ -238,3 +238,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Improve performance by caching the result of the expensive lookup
 
 - Implement a simple health check endpoint for the load balancer
+
+- Improve test coverage for the helpers module to above 90%
