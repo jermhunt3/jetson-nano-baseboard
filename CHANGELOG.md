@@ -249,3 +249,6 @@
 
 ## 2023-01-05
 - Correct the timestamp format to use ISO 8601 for consistency
+
+## 2023-01-05
+- Fix the ordering of middleware so auth runs before the handler
