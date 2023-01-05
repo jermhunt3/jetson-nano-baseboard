@@ -236,3 +236,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Bump dependency to get the security fix for the reported CVE
 
 - Improve performance by caching the result of the expensive lookup
+
+- Implement a simple health check endpoint for the load balancer
