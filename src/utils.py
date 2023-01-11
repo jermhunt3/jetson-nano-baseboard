@@ -162,3 +162,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Improve the error recovery when the database connection is lost
+
+# Clean up the TODO comments that were already addressed
