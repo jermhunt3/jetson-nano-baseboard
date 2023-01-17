@@ -258,3 +258,6 @@
 
 ## 2023-01-17
 - Remove the experimental feature that didn't make it into the release
+
+## 2023-01-17
+- Handle the case when the external service returns an empty list

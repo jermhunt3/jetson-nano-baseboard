@@ -166,3 +166,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Improve the setup script to check for required tools before running
+
+# Support both relative and absolute paths for the config file
