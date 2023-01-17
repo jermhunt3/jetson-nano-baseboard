@@ -255,3 +255,6 @@
 
 ## 2023-01-11
 - Fix race condition in the cache that could return stale data under load
+
+## 2023-01-17
+- Remove the experimental feature that didn't make it into the release

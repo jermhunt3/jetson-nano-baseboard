@@ -164,3 +164,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Clean up the TODO comments that were already addressed
+
+# Improve the setup script to check for required tools before running
