@@ -168,3 +168,5 @@
 # Improve the setup script to check for required tools before running
 
 # Support both relative and absolute paths for the config file
+
+# Improve the CLI help text so it's clear how to use each option

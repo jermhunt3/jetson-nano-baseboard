@@ -158,3 +158,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Bump the tool version and update the pre-commit hook config
