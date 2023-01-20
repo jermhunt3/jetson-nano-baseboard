@@ -146,3 +146,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Add a unit test for the edge case when the list is empty
+
+# Update documentation to reflect the new API and usage examples

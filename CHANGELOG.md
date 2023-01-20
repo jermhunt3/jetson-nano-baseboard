@@ -261,3 +261,6 @@
 
 ## 2023-01-17
 - Handle the case when the external service returns an empty list
+
+## 2023-01-20
+- Handle edge case when the response body is empty but status is 200
