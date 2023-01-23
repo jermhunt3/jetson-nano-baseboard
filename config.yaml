@@ -160,3 +160,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Bump the tool version and update the pre-commit hook config
+
+# Implement request ID propagation for better tracing across services

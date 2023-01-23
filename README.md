@@ -240,3 +240,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Implement a simple health check endpoint for the load balancer
 
 - Improve test coverage for the helpers module to above 90%
+
+- Improve the error recovery when the database connection is lost
