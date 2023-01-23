@@ -204,3 +204,5 @@
 # Update the deployment docs with the new environment variables
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Clean up the test fixtures and move shared data to a single file
