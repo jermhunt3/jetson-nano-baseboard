@@ -244,3 +244,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Improve the error recovery when the database connection is lost
 
 - Fix the encoding issue when reading config files with non-ASCII
+
+- Handle the case when the external service returns an empty list

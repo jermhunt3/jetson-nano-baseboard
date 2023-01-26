@@ -150,3 +150,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Add integration tests for the new export endpoint
+
+# Correct the default path used when no config file is specified
