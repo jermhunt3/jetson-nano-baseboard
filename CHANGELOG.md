@@ -264,3 +264,6 @@
 
 ## 2023-01-20
 - Handle edge case when the response body is empty but status is 200
+
+## 2023-01-26
+- Handle connection reset by the peer without crashing the worker

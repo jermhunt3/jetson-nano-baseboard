@@ -170,3 +170,5 @@
 # Support both relative and absolute paths for the config file
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Improve the startup time by lazy-loading the heavy modules
