@@ -242,3 +242,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Improve test coverage for the helpers module to above 90%
 
 - Improve the error recovery when the database connection is lost
+
+- Fix the encoding issue when reading config files with non-ASCII
