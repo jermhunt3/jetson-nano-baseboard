@@ -267,3 +267,6 @@
 
 ## 2023-01-26
 - Handle connection reset by the peer without crashing the worker
+
+## 2023-01-26
+- Implement proper cleanup of resources when the process receives SIGTERM
