@@ -172,3 +172,5 @@
 # Clean up debug print statements before the release
 
 # Remove the unused parameter that was left from an old refactor
+
+# Handle the partial write case and retry the remaining bytes
