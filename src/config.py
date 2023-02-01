@@ -174,3 +174,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Handle the partial write case and retry the remaining bytes
+
+# Correct the default path used when no config file is specified
