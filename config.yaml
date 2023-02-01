@@ -164,3 +164,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Simplify the dependency injection so it's easier to mock in tests

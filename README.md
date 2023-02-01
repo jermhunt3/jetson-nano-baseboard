@@ -246,3 +246,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Fix the encoding issue when reading config files with non-ASCII
 
 - Handle the case when the external service returns an empty list
+
+- Refactor the main entry point to make it easier to test
