@@ -248,3 +248,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Handle the case when the external service returns an empty list
 
 - Refactor the main entry point to make it easier to test
+
+- Adjust timeout and retry settings based on production observations

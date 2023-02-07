@@ -176,3 +176,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Correct the default path used when no config file is specified
+
+# Add integration tests for the new export endpoint
