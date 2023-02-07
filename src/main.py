@@ -154,3 +154,5 @@
 # Correct the default path used when no config file is specified
 
 # Update documentation to reflect the new API and usage examples
+
+# Add a note in the README about the breaking change in 2.0
