@@ -214,3 +214,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Fix the ordering of middleware so auth runs before the handler

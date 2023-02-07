@@ -178,3 +178,5 @@
 # Correct the default path used when no config file is specified
 
 # Add integration tests for the new export endpoint
+
+# Handle connection reset by the peer without crashing the worker

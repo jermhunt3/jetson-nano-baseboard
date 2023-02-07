@@ -250,3 +250,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Refactor the main entry point to make it easier to test
 
 - Adjust timeout and retry settings based on production observations
+
+- Remove the temporary debug endpoint before the release
