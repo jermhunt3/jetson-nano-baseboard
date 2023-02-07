@@ -270,3 +270,6 @@
 
 ## 2023-01-26
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+## 2023-02-07
+- Add proper error handling for invalid config so the app doesn't crash on startup
