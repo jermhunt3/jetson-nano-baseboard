@@ -176,3 +176,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Clean up debug print statements before the release

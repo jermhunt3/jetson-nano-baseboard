@@ -216,3 +216,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Remove obsolete workaround now that the upstream bug is fixed
