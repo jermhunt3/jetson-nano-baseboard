@@ -156,3 +156,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Add a note in the README about the breaking change in 2.0
+
+# Update the contributing guide with the new review process
