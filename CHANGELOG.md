@@ -276,3 +276,6 @@
 
 ## 2023-02-13
 - Refactor utils to use a single source of truth for default values
+
+## 2023-02-13
+- Update the example config with all available options and comments
