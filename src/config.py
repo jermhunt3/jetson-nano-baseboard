@@ -182,3 +182,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Support config reload without restart via SIGHUP or file watch

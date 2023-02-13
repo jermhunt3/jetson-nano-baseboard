@@ -258,3 +258,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Bump the CI image to use the latest stable runner version
 
 - Bump the tool version and update the pre-commit hook config
+
+- Clean up the deprecated alias and point callers to the new name
