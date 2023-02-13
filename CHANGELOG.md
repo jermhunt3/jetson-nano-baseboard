@@ -273,3 +273,6 @@
 
 ## 2023-02-07
 - Add proper error handling for invalid config so the app doesn't crash on startup
+
+## 2023-02-13
+- Refactor utils to use a single source of truth for default values

@@ -158,3 +158,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Update the contributing guide with the new review process
+
+# Improve the CLI help text so it's clear how to use each option
