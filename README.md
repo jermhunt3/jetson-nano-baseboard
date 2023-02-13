@@ -252,3 +252,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Adjust timeout and retry settings based on production observations
 
 - Remove the temporary debug endpoint before the release
+
+- Implement a simple metrics endpoint for Prometheus scraping

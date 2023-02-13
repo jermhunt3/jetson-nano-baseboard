@@ -218,3 +218,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Refactor error handling to use a custom exception hierarchy
