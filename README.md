@@ -254,3 +254,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Remove the temporary debug endpoint before the release
 
 - Implement a simple metrics endpoint for Prometheus scraping
+
+- Bump the CI image to use the latest stable runner version
