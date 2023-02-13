@@ -162,3 +162,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Bump the tool version and update the pre-commit hook config
+
+# Handle connection reset by the peer without crashing the worker

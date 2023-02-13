@@ -256,3 +256,5 @@ This project is licensed under the [Apache-2.0](LICENSE) license.
 - Implement a simple metrics endpoint for Prometheus scraping
 
 - Bump the CI image to use the latest stable runner version
+
+- Bump the tool version and update the pre-commit hook config
