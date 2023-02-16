@@ -279,3 +279,6 @@
 
 ## 2023-02-13
 - Update the example config with all available options and comments
+
+## 2023-02-16
+- Bump the library version and pin the dependency in requirements

@@ -166,3 +166,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Implement fallback to default value when config key is missing
