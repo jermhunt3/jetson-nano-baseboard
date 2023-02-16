@@ -178,3 +178,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Clean up debug print statements before the release
+
+# Bump dependency to get the security fix for the reported CVE
