@@ -282,3 +282,6 @@
 
 ## 2023-02-16
 - Bump the library version and pin the dependency in requirements
+
+## 2023-02-16
+- Simplify the validation flow by reusing the same schema

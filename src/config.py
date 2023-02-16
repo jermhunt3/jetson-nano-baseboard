@@ -184,3 +184,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Simplify error messages so they are actionable for the end user
