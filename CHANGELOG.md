@@ -285,3 +285,6 @@
 
 ## 2023-02-16
 - Simplify the validation flow by reusing the same schema
+
+## 2023-02-22
+- Refactor the main entry point to make it easier to test
